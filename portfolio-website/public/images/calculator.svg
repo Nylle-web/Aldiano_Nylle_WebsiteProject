@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#eef3f8"/>
+  <rect x="48" y="42" width="544" height="316" rx="20" fill="#fff" stroke="#b5c7d8"/>
+  <rect x="48" y="42" width="544" height="54" rx="20" fill="#0d2c54"/>
+  <circle cx="78" cy="69" r="7" fill="#ff8d8d"/>
+  <circle cx="101" cy="69" r="7" fill="#ffd36f"/>
+  <circle cx="124" cy="69" r="7" fill="#a8e6a1"/>
+  <text x="320" y="74" fill="#dce6ef" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">C · CONSOLE CALCULATOR</text>
+  <rect x="78" y="120" width="484" height="202" rx="14" fill="#101b2c"/>
+  <text x="110" y="165" fill="#91b1cd" font-family="Consolas, monospace" font-size="16">$ ./calculator</text>
+  <text x="110" y="210" fill="#ffffff" font-family="Consolas, monospace" font-size="17">Enter operation: 24 / 6</text>
+  <text x="110" y="256" fill="#ffffff" font-family="Consolas, monospace" font-size="17">Result:</text>
+  <text x="190" y="256" fill="#a8e6a1" font-family="Consolas, monospace" font-size="23">4</text>
+  <rect x="110" y="281" width="12" height="20" rx="2" fill="#a8e6a1"/>
+</svg>
