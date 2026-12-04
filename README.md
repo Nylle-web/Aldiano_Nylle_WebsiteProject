@@ -7,9 +7,7 @@ Nylle B. Aldiano | Portfolio
 Nylle B. Aldiano
 
 ## Concept and purpose
-This responsive portfolio introduces Nylle, an Information Technology student seeking internship opportunities. It is intended for recruiters, instructors, and internship coordinators who want to learn about Nylle's background and review examples of their work.
-
-Visitors can explore the profile, skills, education, experience, and projects; switch between light and dark themes; and use the contact form to try its input validation.
+This responsive portfolio is about me, Nylle Aldiano, an Information Technology student. It is intended for recruiters, instructors, and internship coordinators who want to learn about my background and review examples of my work. Visitors can explore my profile, skills, education, experience, and projects; switch between light and dark themes; and use the contact form to try its input validation.
 
 ## Features
 - Single-page navigation with a responsive mobile menu
